@@ -1,0 +1,9 @@
+{
+  "name": "plugin-site",
+  "description": "ryanhelms plugin website pack (inheriting rulebook-global-hub:plugin-site).",
+  "extends": [
+    "rulebook-global-hub:plugin-site"
+  ],
+  "rules": [],
+  "policies": []
+}

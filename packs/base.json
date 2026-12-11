@@ -1,8 +1,9 @@
 {
   "name": "base",
-  "description": "Baseline shared rules for any repository",
-  "extends": [],
-  "rules": [
-    "global/core.md"
-  ]
+  "description": "Baseline ryanhelms organization rules (inheriting rulebook-global-hub:base).",
+  "extends": [
+    "rulebook-global-hub:base"
+  ],
+  "rules": [],
+  "policies": []
 }

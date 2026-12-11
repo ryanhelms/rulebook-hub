@@ -1,0 +1,9 @@
+{
+  "name": "plugin-full",
+  "description": "Complete ryanhelms plugin + website pack (inheriting rulebook-global-hub:plugin-full).",
+  "extends": [
+    "rulebook-global-hub:plugin-full"
+  ],
+  "rules": [],
+  "policies": []
+}
