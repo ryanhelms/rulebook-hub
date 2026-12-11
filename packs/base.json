@@ -1,0 +1,8 @@
+{
+  "name": "base",
+  "description": "Baseline shared rules for any repository",
+  "extends": [],
+  "rules": [
+    "global/core.md"
+  ]
+}
